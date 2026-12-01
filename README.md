@@ -4,7 +4,7 @@ An end-to-end business intelligence project, raw hotel booking data is cleaned a
 
 Live dashboard: [Tableau Public](https://public.tableau.com/views/HotelBookingBI/Dashboard)
 
-![Hotel Booking BI dashboard](dashboard.png)
+![Hotel Booking BI dashboard](Dashboard.png)
 
 ## Business questions and answers
 1. How do bookings and revenue move over time?
